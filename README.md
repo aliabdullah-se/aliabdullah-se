@@ -1,75 +1,33 @@
-<div align="center">
+<img src="assets/banner.svg" alt="Ali Abdullah, software engineering student at FAST-NUCES Lahore" width="100%">
 
-<img src="assets/banner.svg" alt="Ali Abdullah - Software Engineer" width="100%">
+## Hi, I'm Ali Abdullah
 
-<br>
+I'm a software engineering student at **FAST-NUCES Lahore**. I build C++ applications, games and Arduino projects. I like problems where a data structure changes what someone sees on screen, from the next train at a junction to the next emergency in a queue.
 
-🎓 **2nd Year BS Software Engineering** &nbsp;|&nbsp; 💼 **Open to Internships** &nbsp;|&nbsp; 📍 **Lahore, Pakistan**
+**Open to software development internships** · [LinkedIn](https://www.linkedin.com/in/ali-abdullah-790991381) · [Email](mailto:x.ali.abdullah176@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/ali-abdullah-790991381) &nbsp;•&nbsp; [Email](mailto:x.ali.abdullah176@gmail.com) &nbsp;•&nbsp; [LeetCode Repo](https://github.com/aliabdullah-se/leetcode-solutions)
+## Selected work
 
-</div>
+| Project | What to try | Built with |
+| --- | --- | --- |
+| [Lane Drift](https://github.com/aliabdullah-se/Lane-Drift) | Race a second player on one keyboard or beat the fifth-place solo score. | C++ · SFML |
+| [Switchyard](https://github.com/aliabdullah-se/Railway-Controller-AssemblyLanguage) | Route a train through four switches while the game processes keyboard and timer interrupts. | 8086 assembly · NASM |
+| [CityGrid](https://github.com/aliabdullah-se/TGS-City-Grid) | Trace an incident through a registry, a lookup table and a dispatch queue. | C++17 · AVL · BST · hashing · heap |
+| [Connectify](https://github.com/aliabdullah-se/Connectify-New) | Follow a friend request from a Qt signal to a saved notification. | C++17 · Qt Widgets |
+| [Daymark](https://github.com/aliabdullah-se/Daymark) | Change a reading preference and see why a headline moves up the page. | Next.js · TypeScript · RSS |
+| [Bluetooth RC Car](https://github.com/aliabdullah-se/Arduinio-RC-Car-Project) | Trace a one-byte command through the motor controller. | Arduino · Bluetooth |
+| [Nexus Orb](https://aliabdullah-se.github.io/responsive-web-project/) | Resize a product page with a CSS-only menu and feature accordion. | HTML · CSS |
 
----
+## Team project
 
-## 🎯 Focus Areas
+I worked on [BarcodeHub](https://github.com/aliabdullah-se/Bar-Code-System-CPP) with classmates at FAST-NUCES. The [worked barcode example](https://github.com/aliabdullah-se/Bar-Code-System-CPP/blob/main/docs/increment-2/presentation/ean8-worked-example.md) follows an EAN-8 scan from its check digit to a product lookup. The repository lists the full team and project milestones.
 
-<img src="assets/focus.svg" alt="Focus areas" width="100%">
+## Robotics and coursework
 
----
+My background includes mechatronics, microcontrollers and circuit design, with competition awards at UET, UCP and COMSATS. I also hold a Microsoft Office Specialist certification.
 
-## 👨‍💻 About
+- [CS Fundamentals](https://github.com/aliabdullah-se/cs-fundamentals-rebuild) covers three semesters of C++ labs, from input validation to tree operations.
+- [Assembly labs](https://github.com/aliabdullah-se/Computer-Organization-and-Assembly-Language-COAL-) pair NASM programs with register and memory exercises.
+- [LeetCode notebook](https://github.com/aliabdullah-se/leetcode-solutions) tracks drafts, worked examples and complexity analysis.
 
-I'm a second-year Software Engineering student at **FAST-NUCES Lahore** combining a software degree with hands-on robotics and embedded-systems experience. I've built full-stack MERN applications, a complete social media application in C++ using object-oriented design, and a retro 1-player and 2-player racing game in SFML.
-
-I'm deepening my data structures and algorithms through coursework and daily LeetCode practice, aiming for higher studies abroad and a career in software engineering.
-
-```text
-learn  ->  build  ->  compete  ->  repeat
-```
-
-**I'm open to software development internships. Let's talk.**
-
----
-
-## 🏆 Experience and Achievements
-
-| Area | Details |
-|------|---------|
-| 🤖 **Robotics and Mechatronics Competitions** | Multiple awards at leading universities including **UET**, **UCP** and **COMSATS** <br> *(add: competition name, position, year)* |
-| 🛠️ **Professional Experience** | Mechatronics, Arduino, microcontrollers and circuit design <br> *(add: organization, role, duration)* |
-| 📜 **Certifications** | Microsoft Office Specialist (MOS), Microsoft <br> Mechatronics, Arduino, microcontrollers and circuit design <br> *(add: certificate names and issuers)* |
-
----
-
-## 🛠️ Technical Stack
-
-<img src="assets/stack.svg" alt="Technical stack" width="100%">
-
----
-
-## 📂 Featured Projects
-
-| # | Project | Highlights |
-|---|---------|------------|
-| 01 | [**Connectify-New**](https://github.com/aliabdullah-se/Connectify-New) | Full social media application built from scratch with OOP in C++ |
-| 02 | **Retro Racing Game** | 1-player and 2-player racing game - C++ - SFML |
-| 03 | **MERN Web Applications** | Full-stack apps - MongoDB - Express - React - Node.js |
-| 04 | [**Arduino-RC-Car-Project**](https://github.com/aliabdullah-se/Arduino-RC-Car-Project) | Adaptive cruise-controlled RC car - Arduino Uno - Bluetooth |
-| 05 | [**leetcode-solutions**](https://github.com/aliabdullah-se/leetcode-solutions) | C++ solutions organized by topic with complexity notes |
-| 06 | [**cs-fundamentals-rebuild**](https://github.com/aliabdullah-se/cs-fundamentals-rebuild) | Programming fundamentals and OOP as a path to data structures |
-| 07 | [**COAL**](https://github.com/aliabdullah-se/Computer-Organization-and-Assembly-Language-COAL-) | Nasm - Intel 8088 - DOSBox - AFD debugger |
-
----
-
-## 🌱 Currently
-
-- 🔗 Linked lists, stacks and queues for Data Structures
-- 💻 Daily LeetCode practice (NeetCode roadmap)
-- 🎯 Seeking a software development internship
-
----
-
-<img src="assets/strengths.svg" alt="Core strengths" width="100%">
-
-<img src="assets/footer.svg" alt="Footer" width="100%">
+<img src="assets/stack.svg" alt="Technologies including C++, JavaScript, assembly, MERN, Arduino, Git and SFML" width="100%">
