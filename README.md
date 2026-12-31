@@ -18,6 +18,17 @@ I'm a software engineering student at **FAST-NUCES Lahore**. I build C++ applica
 | [Bluetooth RC Car](https://github.com/aliabdullah-se/Arduinio-RC-Car-Project) | Trace a one-byte command through the motor controller. | Arduino · Bluetooth |
 | [Nexus Orb](https://aliabdullah-se.github.io/responsive-web-project/) | Resize a product page with a CSS-only menu and feature accordion. | HTML · CSS |
 
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/aliabdullah-se/Lane-Drift"><img src="https://raw.githubusercontent.com/aliabdullah-se/Lane-Drift/main/.github/images/gameplay.jpg" alt="Lane Drift gameplay on the grass map" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/aliabdullah-se/Railway-Controller-AssemblyLanguage"><img src="https://raw.githubusercontent.com/aliabdullah-se/Railway-Controller-AssemblyLanguage/main/.github/images/gameplay.png" alt="Switchyard running in DOSBox with trains on the track" width="100%"></a></td>
+</tr>
+<tr>
+<td align="center">Lane Drift</td>
+<td align="center">Switchyard</td>
+</tr>
+</table>
+
 ## Team project
 
 I worked on [BarcodeHub](https://github.com/aliabdullah-se/Bar-Code-System-CPP) with classmates at FAST-NUCES. The [worked barcode example](https://github.com/aliabdullah-se/Bar-Code-System-CPP/blob/main/docs/increment-2/presentation/ean8-worked-example.md) follows an EAN-8 scan from its check digit to a product lookup. The repository lists the full team and project milestones.
